@@ -6,25 +6,31 @@ Prévenir les animateurs d'AS par notification push quand un article Opuss les c
 Décisions prises
 
 Notifications push uniquement (pas d'e-mail, pas de WhatsApp)
-Périmètre : articles du SR Versailles et du SD 78, hors districts
+Périmètre : articles publics du SR Versailles et du SD 78, hors districts
 Filtre par disciplines (129 relevées, environ 60 réellement concernées), sans mots clés pour l'instant
-Le push renvoie vers l'article sur Opuss (reconnexion acceptée)
+Le push renvoie vers l'article sur Opuss (connexion éventuelle par l'utilisateur)
 L'appli garde seulement titre, date, activité, lien (jamais de noms d'élèves)
 Historique des notifications : liste commune (titre, date, activité, lien), filtrée par disciplines ; marquage « lu » enregistré sur le téléphone seulement
 
 Règles techniques
 
 Nouvel article = numéro inconnu ; correctif = date modifiée
-Ne pas interroger Opuss avant l'accord écrit de l'UNSS
-Ensuite, solution proposée par la DSI (flux officiel ou compte de service)
-Articles informatifs : accès libre sur la page d'accueil d'Opuss
-Articles d'inscription aux compétitions ou de commande de licences : connexion requise
+Consultation automatisée limitée aux articles publics, 1 fois par jour ; aucun accès aux articles connectés
 
-En attente (réponses DSI)
+Réponses de l'UNSS
 
-Autorisation écrite, double authentification, fréquence d'interrogation
-Authentification : durée de session, « rester connecté », redirection vers l'article après connexion
+DSI (4/12/2026) : pas de compte de service, pas de flux, 2FA non négociable ; suggestion d'un service d'abonnement intégré à Opuss
+Accord (5/12/2026) : consultation automatisée des articles publics, 1 fois par jour, y compris les filtres de la page d'accueil
+
+Constat sur Opuss
+
+Environ 115 articles publics dans le périmètre (SR Versailles 85, SD 78 30), au 5/12/2026
+La liste donne numéro, titre, date de modification et niveau ; la discipline demande d'ouvrir l'article (à faire valider)
+
+En attente
+
+Validation par la DSI de l'ouverture des articles nouveaux ou modifiés
 Outil gratuit d'envoi des push
 
 Prochaine étape
-Prototype avec données fictives
+Construction du collecteur quotidien
